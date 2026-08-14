@@ -1,0 +1,111 @@
+body {
+  background-color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  margin-top: 70px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.card {
+  width: 90%;
+  max-width: 500px;
+  margin: 0 auto;
+  background: linear-gradient(
+    120deg,
+    rgb(133, 248, 248),
+    rgb(134, 220, 242),
+    rgb(130, 194, 246),
+    rgb(111, 99, 237)
+  );
+  border-radius: 30px;
+  box-shadow: black 20px 20px 20px 0px;
+}
+
+.searchbar {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 15px;
+  padding-top: 30px;
+  width: 100%;
+}
+.searchbar input {
+  text-align: center;
+  width: 350px;
+  height: 50px;
+  border-radius: 30px;
+  border: 0;
+  font-size: 20px;
+}
+.searchbar button {
+  border-radius: 50%;
+  border: 0;
+  height: 50px;
+  width: 50px;
+  cursor: pointer;
+}
+
+.searchbar img {
+  height: 20px;
+  width: auto;
+}
+.weathericon {
+  width: 150px;
+  height: 150px;
+}
+.display {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding-top: 30px;
+  padding-bottom: 40px;
+}
+.display img {
+  width: auto;
+  height: 170px;
+  margin-bottom: 0;
+}
+.display h1 {
+  font-size: 70px;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+.temp {
+  margin-top: -20px;
+  font-size: 220px;
+}
+.city {
+  font-size: 40px;
+  margin-top: -40px;
+}
+.details {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  gap: 20px;
+  width: 100%;
+  padding-bottom: 30px;
+}
+
+.col {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+.col p {
+  padding: 0;
+  font-size: 18px;
+  margin: 0;
+}
+.col img {
+  height: 40px;
+  width: auto;
+}
+.col h2 {
+  font-size: 30px;
+  padding-bottom: 0;
+  margin: 0;
+}
